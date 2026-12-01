@@ -1,0 +1,7 @@
+# Lista podmiotów do weryfikacji (polecenie: partia)
+# Format linii: NIP albo NIP;NUMER_RACHUNKU
+# Linie zaczynające się od znaku # są pomijane.
+# Poniższe numery są fikcyjne i służą wyłącznie jako przykład formatu.
+
+1234563218
+9876543210;61109010140000071219812874
