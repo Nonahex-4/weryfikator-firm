@@ -1,6 +1,6 @@
 # Weryfikator firm
 
-[![Testy](https://github.com/UZYTKOWNIK/weryfikator-firm/actions/workflows/testy.yml/badge.svg)](https://github.com/UZYTKOWNIK/weryfikator-firm/actions/workflows/testy.yml)
+[![Testy](https://github.com/Nonahex-4/weryfikator-firm/actions/workflows/testy.yml/badge.svg)](https://github.com/Nonahex-4/weryfikator-firm/actions/workflows/testy.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Zależności](https://img.shields.io/badge/zaleznosci-brak-brightgreen)
 ![Licencja](https://img.shields.io/badge/licencja-MIT-lightgrey)
@@ -133,7 +133,7 @@ sequenceDiagram
 - brak zależności zewnętrznych, wyłącznie biblioteka standardowa.
 
 ```
-git clone https://github.com/UZYTKOWNIK/weryfikator-firm.git
+git clone https://github.com/Nonahex-4/weryfikator-firm.git
 cd weryfikator-firm
 python weryfikator.py wersja
 ```
